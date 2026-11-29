@@ -1,29 +1,29 @@
-# 📊 WhereMyDollarGo: Weekly Executive Report (2026-11-22)
+# 📊 WhereMyDollarGo: Weekly Executive Report (2026-11-29)
 
 ## 1. System Health & Autonomous Status
 - **Cloud Pipeline**: Online & Active (GitHub Actions)
 - **Channel**: `@WhereMyDollarGo`
-- **Total Content Slots Managed**: 35
-- **Videos Published to YouTube**: 20
-- **Ready in Publish Queue**: 15
+- **Total Content Slots Managed**: 48
+- **Videos Published to YouTube**: 27
+- **Ready in Publish Queue**: 21
 
 ## 2. Recent Production Slots & Visual Styles
 | Slot Date | Title | Visual Style | Status |
 |---|---|---|---|
-| 2026-11-16 | What is a Tax? (Explained in 40 Seconds) | Stickman Explainer | ✅ Live on YouTube |
-| 2026-11-16 | What is the Stock Market? (The Pizza Analogy) | Stickman Explainer | ✅ Live on YouTube |
-| 2026-11-17 | What is a Trade in the Stock Market? | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-17 | How a Trade is Actually Done (Behind the Scenes) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-18 | What is Inflation? (The Candy Bar Rule) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-18 | How Does Money Actually Work? (The Truth in 30 Seconds) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-19 | What is a Tax? (Explained in 40 Seconds) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-19 | What is the Stock Market? (The Pizza Analogy) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-20 | What is a Trade in the Stock Market? | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-20 | How a Trade is Actually Done (Behind the Scenes) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-21 | What is Inflation? (The Candy Bar Rule) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-21 | How Does Money Actually Work? (The Truth in 30 Seconds) | Stickman Explainer | 📦 Staged in Repo |
-| 2026-11-22 | What is a Tax? (Explained in 40 Seconds) | Stickman Explainer | 📦 Staged in Repo |
 | 2026-11-22 | What is the Stock Market? (The Pizza Analogy) | Stickman Explainer | 📦 Staged in Repo |
+| 2026-11-23 | What is a Trade in the Stock Market? | Stickman Explainer | 📦 Staged in Repo |
+| 2026-11-23 | How a Trade is Actually Done (Behind the Scenes) | Stickman Explainer | 📦 Staged in Repo |
+| 2026-11-24 | What is Inflation? (The Candy Bar Rule) | Stickman Explainer | 📦 Staged in Repo |
+| 2026-11-24 | How Does Money Actually Work? (The Truth in 30 Seconds) | Stickman Explainer | 📦 Staged in Repo |
+| 2026-11-25 | What is a Tax? (Explained in 40 Seconds) | Stickman Explainer | 📦 Staged in Repo |
+| 2026-11-26 | What is the Stock Market? (The Pizza Analogy) | Stickman Explainer | 📦 Staged in Repo |
+| 2026-11-27 | What is a Trade in the Stock Market? | Stickman Explainer | ✅ Live on YouTube |
+| 2026-11-27 | How a Trade is Actually Done (Behind the Scenes) | Stickman Explainer | ✅ Live on YouTube |
+| 2026-11-28 | What is Inflation? (The Candy Bar Rule) | Stickman Explainer | ✅ Live on YouTube |
+| 2026-11-28 | How Does Money Actually Work? (The Truth in 30 Seconds) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
+| 2026-11-29 | What is a Tax? (Explained in 40 Seconds) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
+| 2026-11-29 | What is the Stock Market? (The Pizza Analogy) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
+| 2026-11-30 | What is a Trade in the Stock Market? | 2D Flat Architectural Explainer | ✅ Live on YouTube |
 
 ## 3. Next Week's Upcoming Queue
 The autonomous pipeline has pre-loaded upcoming finance topics in `topics.json`.
