@@ -1,8 +1,8 @@
 {
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
-  "next_topic_index": 43,
-  "last_run_utc": "2026-11-30T23:59:01.970671+00:00",
+  "next_topic_index": 44,
+  "last_run_utc": "2026-12-02T08:38:11.163808+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -440,6 +440,15 @@
       "youtube_id": "UIbk9PMnQvs",
       "status": "PUBLISHED",
       "scheduled_at": "2026-11-30T23:59:01.970655+00:00"
+    },
+    "2026-12-02_slot1_Midday_Lunch_Peak_1230ET": {
+      "topic_id": "explainer_001_what_is_a_tax",
+      "title": "What is a Tax? (Explained in 40 Seconds)",
+      "style": "2D Flat Architectural Explainer",
+      "publish_at": "2026-12-02T17:30:00Z",
+      "youtube_id": "ACGKg_Y-3O4",
+      "status": "PUBLISHED",
+      "scheduled_at": "2026-12-02T08:38:11.163790+00:00"
     }
   },
   "weekly_history": []
