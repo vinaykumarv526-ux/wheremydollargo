@@ -1,8 +1,8 @@
 {
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
-  "next_topic_index": 45,
-  "last_run_utc": "2026-12-03T13:12:35.634938+00:00",
+  "next_topic_index": 46,
+  "last_run_utc": "2026-12-04T10:35:37.450430+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -458,6 +458,15 @@
       "youtube_id": "m-nOj3yFDgA",
       "status": "PUBLISHED",
       "scheduled_at": "2026-12-03T13:12:35.634921+00:00"
+    },
+    "2026-12-04_slot1_Midday_Lunch_Peak_1230ET": {
+      "topic_id": "explainer_003_what_is_a_trade",
+      "title": "What is a Trade in the Stock Market?",
+      "style": "2D Flat Architectural Explainer",
+      "publish_at": "2026-12-04T17:30:00Z",
+      "youtube_id": null,
+      "status": "STAGED",
+      "scheduled_at": "2026-12-04T10:35:37.450420+00:00"
     }
   },
   "weekly_history": []
