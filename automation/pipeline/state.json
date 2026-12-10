@@ -1,8 +1,8 @@
 {
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
-  "next_topic_index": 54,
-  "last_run_utc": "2026-12-08T22:17:28.875507+00:00",
+  "next_topic_index": 55,
+  "last_run_utc": "2026-12-10T01:24:06.876638+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -539,6 +539,15 @@
       "youtube_id": null,
       "status": "STAGED",
       "scheduled_at": "2026-12-08T22:17:28.875486+00:00"
+    },
+    "2026-12-10_slot1_Midday_Lunch_Peak_1230ET": {
+      "topic_id": "explainer_000_how_money_works_stickman",
+      "title": "How Does Money Actually Work? (The Truth in 30 Seconds)",
+      "style": "2D Flat Architectural Explainer",
+      "publish_at": "2026-12-10T17:30:00Z",
+      "youtube_id": null,
+      "status": "STAGED",
+      "scheduled_at": "2026-12-10T01:24:06.876625+00:00"
     }
   },
   "weekly_history": []
