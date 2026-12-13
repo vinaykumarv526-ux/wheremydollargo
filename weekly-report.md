@@ -1,29 +1,29 @@
-# 📊 WhereMyDollarGo: Weekly Executive Report (2026-12-06)
+# 📊 WhereMyDollarGo: Weekly Executive Report (2026-12-13)
 
 ## 1. System Health & Autonomous Status
 - **Cloud Pipeline**: Online & Active (GitHub Actions)
 - **Channel**: `@WhereMyDollarGo`
-- **Total Content Slots Managed**: 58
+- **Total Content Slots Managed**: 66
 - **Videos Published to YouTube**: 32
-- **Ready in Publish Queue**: 26
+- **Ready in Publish Queue**: 34
 
 ## 2. Recent Production Slots & Visual Styles
 | Slot Date | Title | Visual Style | Status |
 |---|---|---|---|
-| 2026-11-28 | How Does Money Actually Work? (The Truth in 30 Seconds) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
-| 2026-11-29 | What is a Tax? (Explained in 40 Seconds) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
-| 2026-11-29 | What is the Stock Market? (The Pizza Analogy) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
-| 2026-11-30 | What is a Trade in the Stock Market? | 2D Flat Architectural Explainer | ✅ Live on YouTube |
-| 2026-11-30 | How a Trade is Actually Done (Behind the Scenes) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
-| 2026-12-01 | What is Inflation? (The Candy Bar Rule) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
-| 2026-12-01 | How Does Money Actually Work? (The Truth in 30 Seconds) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
-| 2026-12-02 | What is a Tax? (Explained in 40 Seconds) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
 | 2026-12-03 | What is the Stock Market? (The Pizza Analogy) | 2D Flat Architectural Explainer | ✅ Live on YouTube |
 | 2026-12-04 | What is a Trade in the Stock Market? | 2D Flat Architectural Explainer | 📦 Staged in Repo |
 | 2026-12-04 | How a Trade is Actually Done (Behind the Scenes) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
 | 2026-12-05 | What is Inflation? (The Candy Bar Rule) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
 | 2026-12-05 | How Does Money Actually Work? (The Truth in 30 Seconds) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
 | 2026-12-06 | What is a Tax? (Explained in 40 Seconds) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-06 | What is the Stock Market? (The Pizza Analogy) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-07 | What is a Trade in the Stock Market? | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-08 | How a Trade is Actually Done (Behind the Scenes) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-08 | What is Inflation? (The Candy Bar Rule) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-10 | How Does Money Actually Work? (The Truth in 30 Seconds) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-11 | What is a Tax? (Explained in 40 Seconds) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-12 | What is the Stock Market? (The Pizza Analogy) | 2D Flat Architectural Explainer | 📦 Staged in Repo |
+| 2026-12-13 | What is a Trade in the Stock Market? | 2D Flat Architectural Explainer | 📦 Staged in Repo |
 
 ## 3. Next Week's Upcoming Queue
 The autonomous pipeline has pre-loaded upcoming finance topics in `topics.json`.
