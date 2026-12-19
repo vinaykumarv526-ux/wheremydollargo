@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 65,
-  "last_run_utc": "2026-12-19T00:13:23.716934+00:00",
+  "last_run_utc": "2026-12-19T15:45:45.920515+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -637,7 +637,7 @@
       "publish_at": "2026-12-19T17:30:00Z",
       "youtube_id": null,
       "status": "STAGED",
-      "scheduled_at": "2026-12-19T00:13:23.716916+00:00"
+      "scheduled_at": "2026-12-19T15:45:45.920500+00:00"
     }
   },
   "weekly_history": []
