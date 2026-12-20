@@ -77,3 +77,4 @@ Rule: **Never reuse a visual style within the last 20 videos.**
 | Auto | 2026-12-19 | How a Trade is Actually Done (Behind the Scenes) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-19 | How a Trade is Actually Done (Behind the Scenes) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-20 | What is Inflation? (The Candy Bar Rule) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
+| Auto | 2026-12-20 | What is Inflation? (The Candy Bar Rule) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
