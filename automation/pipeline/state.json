@@ -1,8 +1,8 @@
 {
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
-  "next_topic_index": 71,
-  "last_run_utc": "2026-12-23T01:11:11.740220+00:00",
+  "next_topic_index": 72,
+  "last_run_utc": "2026-12-23T17:54:45.614573+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -692,6 +692,15 @@
       "youtube_id": null,
       "status": "STAGED",
       "scheduled_at": "2026-12-23T01:11:11.740207+00:00"
+    },
+    "2026-12-23_slot2_Evening_Prime_Peak_1830ET": {
+      "topic_id": "explainer_005_what_is_inflation",
+      "title": "What is Inflation? (The Candy Bar Rule)",
+      "style": "2D Flat Architectural Explainer",
+      "publish_at": "2026-12-23T23:30:00Z",
+      "youtube_id": null,
+      "status": "STAGED",
+      "scheduled_at": "2026-12-23T17:54:45.614555+00:00"
     }
   },
   "weekly_history": []
