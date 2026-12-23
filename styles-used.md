@@ -82,3 +82,4 @@ Rule: **Never reuse a visual style within the last 20 videos.**
 | Auto | 2026-12-21 | What is a Tax? (Explained in 40 Seconds) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-22 | What is the Stock Market? (The Pizza Analogy) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-22 | What is a Trade in the Stock Market? | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
+| Auto | 2026-12-23 | How a Trade is Actually Done (Behind the Scenes) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
