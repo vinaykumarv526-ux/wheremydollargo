@@ -60,6 +60,7 @@ jobs:
         run: |
           git config user.name "WhereMyDollarGo Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add publish-queue/ automation/pipeline/state.json automation/pipeline/strategy_state.json automation/pipeline/reach_report.md styles-used.md sources.md
+          git add publish-queue/ automation/pipeline/state.json automation/pipeline/strategy_state.json styles-used.md sources.md
+          [ -f automation/pipeline/reach_report.md ] && git add automation/pipeline/reach_report.md || true
           git commit -m "chore(pipeline): automated US peak content generation [skip ci]" || echo "No changes to commit"
           git push origin main
