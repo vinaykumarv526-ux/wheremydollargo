@@ -1,0 +1,56 @@
+{
+  "active_method": "DARK_WEALTH_XRAY",
+  "method_rotation": [
+    "DARK_WEALTH_XRAY",
+    "MONEY_TRAP_ALERT",
+    "EMERALD_DEBT_HACK"
+  ],
+  "method_profiles": {
+    "DARK_WEALTH_XRAY": {
+      "theme": "dark_xray",
+      "voice": "en-US-AndrewNeural",
+      "rate": "+12%",
+      "label": "Dark Wealth X-Ray (Gold/Navy)"
+    },
+    "MONEY_TRAP_ALERT": {
+      "theme": "crimson_alert",
+      "voice": "en-US-GuyNeural",
+      "rate": "+15%",
+      "label": "Hidden Money Trap Alert (Crimson/Amber)"
+    },
+    "EMERALD_DEBT_HACK": {
+      "theme": "emerald_hack",
+      "voice": "en-US-AvaNeural",
+      "rate": "+10%",
+      "label": "Emerald Money Hack Breakdown"
+    }
+  },
+  "method_started_utc": "2026-12-24T19:35:00Z",
+  "generation": 2,
+  "thresholds": {
+    "min_evaluated_videos": 4,
+    "min_age_hours": 24,
+    "min_interval_hours": 72,
+    "keep_min_avg_views": 50,
+    "keep_min_max_views": 250,
+    "keep_min_sub_gain": 2
+  },
+  "last_observation_utc": "2026-12-24T19:35:00Z",
+  "last_channel_snapshot": {
+    "views": 781,
+    "subscribers": 0,
+    "videos": 71
+  },
+  "history": [
+    {
+      "observed_utc": "2026-12-24T19:35:00Z",
+      "evaluated_method": "STICKMAN_REPEATED_TAX_LOOP",
+      "decision": "SWITCH_METHOD",
+      "next_method": "DARK_WEALTH_XRAY",
+      "evaluated_count": 15,
+      "avg_views": 5.5,
+      "max_views": 48,
+      "reason": "Low reach (avg=5.5 views across 15 videos, duplicate hardcoded Tax loop). Pivoting to DARK_WEALTH_XRAY with 18+ fresh US personal finance topics at 1/day peak."
+    }
+  ]
+}

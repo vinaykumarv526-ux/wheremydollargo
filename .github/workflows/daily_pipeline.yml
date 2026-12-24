@@ -2,9 +2,8 @@ name: WhereMyDollarGo Daily Autonomous Production Pipeline
 
 on:
   schedule:
-    # Runs in cloud at 11:00 UTC (7:00 AM ET) and 21:00 UTC (5:00 PM ET)
-    # Staging & scheduling directly ahead of US Midday (12:30 PM ET) and Prime Evening (6:30 PM ET) peaks
-    - cron: '0 11,21 * * *'
+    # Runs once daily ahead of US Prime Evening Peak (23:30 UTC / 6:30 PM ET)
+    - cron: '0 21 * * *'
   workflow_dispatch:
     inputs:
       slots_to_generate:
@@ -43,7 +42,7 @@ jobs:
           python -m pip install --upgrade pip
           pip install requests edge-tts pillow google-auth-oauthlib google-api-python-client numpy scipy
 
-      - name: Run Buffer Scheduler & Daily Content Pipeline (Peak Timing)
+      - name: Evaluate Reach & Run 1/Day Peak Buffer Scheduler
         env:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -53,6 +52,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           export PYTHONPATH="automation:automation/pipeline:$PYTHONPATH"
+          python automation/pipeline/reach_observer.py || echo "Reach observer notice"
           COUNT="${{ github.event.inputs.slots_to_generate || '1' }}"
           python automation/pipeline/buffer_scheduler.py "$COUNT"
 
@@ -60,6 +60,6 @@ jobs:
         run: |
           git config user.name "WhereMyDollarGo Bot"
           git config user.email "bot@users.noreply.github.com"
-          git add publish-queue/ automation/pipeline/state.json styles-used.md sources.md
+          git add publish-queue/ automation/pipeline/state.json automation/pipeline/strategy_state.json automation/pipeline/reach_report.md styles-used.md sources.md
           git commit -m "chore(pipeline): automated US peak content generation [skip ci]" || echo "No changes to commit"
           git push origin main

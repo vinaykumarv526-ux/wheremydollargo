@@ -35,21 +35,15 @@ def get_target_slots(now_utc=None):
         now_utc = datetime.now(timezone.utc)
 
     slots = []
-    # 2-day buffer: today, tomorrow, day after tomorrow
+    # 1 Peak Short/day (Day 0, 1, 2 at 6:30 PM ET = 23:30 UTC) to prevent repetitive-slot throttling
     for day_offset in [0, 1, 2]:
         target_date = (now_utc + timedelta(days=day_offset)).date()
-        
-        # Midday lunch peak (17:30 UTC = 12:30 PM ET) and Evening prime peak (23:30 UTC = 6:30 PM ET)
-        times = [
-            (17, 30, "Midday_Lunch_Peak_1230ET"),
-            (23, 30, "Evening_Prime_Peak_1830ET")
-        ]
+        times = [(23, 30, "Evening_Prime_Peak_1830ET")]
 
         for i, (hour, minute, label) in enumerate(times, 1):
             slot_dt = datetime(target_date.year, target_date.month, target_date.day, hour, minute, tzinfo=timezone.utc)
-            # Only keep slots in the future (at least 15 min from now)
             if slot_dt > now_utc + timedelta(minutes=15):
-                slot_id = f"{target_date.strftime('%Y-%m-%d')}_slot{i}_{label}"
+                slot_id = f"{target_date.strftime('%Y-%m-%d')}_peak{i}_{label}"
                 slots.append({
                     "id": slot_id,
                     "date": str(target_date),
@@ -60,6 +54,19 @@ def get_target_slots(now_utc=None):
                 })
 
     return slots
+
+
+def load_active_strategy():
+    strat_file = PIPELINE_DIR / "strategy_state.json"
+    if strat_file.exists():
+        try:
+            strat = json.loads(strat_file.read_text(encoding="utf-8"))
+            m = strat.get("active_method", "DARK_WEALTH_XRAY")
+            p = strat.get("method_profiles", {}).get(m, {})
+            return m, p
+        except Exception:
+            pass
+    return "DARK_WEALTH_XRAY", {"theme": "dark_xray", "voice": "en-US-AndrewNeural", "rate": "+12%", "label": "Dark Wealth X-Ray"}
 
 def build_topic_package(topic, slot):
     date_str = slot["date"]
@@ -159,19 +166,33 @@ def maintain_schedule_buffer(max_to_process=1):
 
     from uploader import upload_to_youtube
 
+    active_method, profile = load_active_strategy()
+    used_topic_ids = {s.get("topic_id") for s in scheduled_slots.values() if s.get("topic_id")}
+    used_titles = {str(s.get("title", "")).strip().lower() for s in scheduled_slots.values() if s.get("title")}
+
     to_process = unfilled[:max_to_process]
-    print(f"Processing {len(to_process)} peak slot(s)...")
+    print(f"Processing {len(to_process)} peak slot(s) via [{active_method}]...")
 
     for slot in to_process:
         if slot["id"] in scheduled_slots:
             slot_entry = scheduled_slots[slot["id"]]
             topic_id = slot_entry.get("topic_id")
-            topic = next((t for t in topics if t["id"] == topic_id), topics[next_idx % len(topics)])
+            topic = next((t for t in topics if t["id"] == topic_id), None)
         else:
-            topic = topics[next_idx % len(topics)]
-            next_idx += 1
+            topic = None
 
-        style_name = topic.get("style", "Stickman Explainer")
+        if topic is None:
+            fresh_pool = [t for t in topics if t["id"] not in used_topic_ids and t["title"].strip().lower() not in used_titles]
+            if fresh_pool:
+                topic = fresh_pool[0]
+            else:
+                topic = topics[next_idx % len(topics)]
+                next_idx += 1
+
+        used_topic_ids.add(topic["id"])
+        used_titles.add(topic["title"].strip().lower())
+
+        style_name = profile.get("label", topic.get("style", "Dark Wealth X-Ray"))
         print(f"\n--- Staging Peak Slot: {slot['id']} ({slot['iso']}) ---")
         print(f"Topic: {topic['title']} [{style_name}]")
 
@@ -180,32 +201,21 @@ def maintain_schedule_buffer(max_to_process=1):
         rendered_mp4 = pkg_dir / "video.mp4"
         yt_id = None
 
-        # Autonomously render video using 2D Flat Architectural Explainer Engine
+        # Render dynamically matched to topic + active strategy theme/voice/rate
         if not rendered_mp4.exists():
-            try:
-                import sys
-                sys.path.append(str(ROOT / "automation"))
-                from architectural_engine import render_architectural_video
-                print(f"Autonomously rendering 2D Flat Architectural Explainer for {topic['id']}...")
-                render_architectural_video(topic, rendered_mp4)
-            except Exception as e_arch:
-                print(f"Architectural engine notice ({e_arch}), trying fallback renderer...")
-                if "scenes" in topic:
-                    try:
-                        from stickman_engine import render_stickman_video
-                        render_stickman_video(topic, rendered_mp4)
-                    except Exception as e_stick:
-                        print(f"Stickman video render failed, trying video_engine: {e_stick}")
-                        try:
-                            from video_engine import render_short_video
-                            render_short_video(
-                                topic_id=f"{slot['id']}_{topic['id']}",
-                                script_text=topic.get("script", topic.get("hook", "")),
-                                scenes_spec=topic["scenes"],
-                                output_mp4=rendered_mp4
-                            )
-                        except Exception as e2:
-                            print(f"Fallback render notice: {e2}")
+            import sys
+            sys.path.append(str(ROOT / "automation"))
+            from video_engine import render_short_video
+            render_short_video(
+                topic_id=f"{slot['id']}_{topic['id']}",
+                script_text=topic.get("script", topic.get("hook", "")),
+                scenes_spec=topic["scenes"],
+                output_mp4=rendered_mp4,
+                theme=profile.get("theme", "dark_xray"),
+                voice=profile.get("voice", "en-US-AndrewNeural"),
+                rate=profile.get("rate", "+12%"),
+                takeaway_text=topic.get("takeaway", ""),
+            )
 
         if rendered_mp4.exists():
             yt_id = upload_to_youtube(
@@ -220,6 +230,7 @@ def maintain_schedule_buffer(max_to_process=1):
             "topic_id": topic["id"],
             "title": topic["title"],
             "style": style_name,
+            "method": active_method,
             "publish_at": slot["iso"],
             "youtube_id": yt_id,
             "status": "PUBLISHED" if yt_id else "STAGED",

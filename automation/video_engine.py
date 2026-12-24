@@ -46,11 +46,35 @@ def get_font(size):
     except Exception:
         return None
 
-async def synthesize_voice(text, output_audio_path, voice="en-US-GuyNeural"):
+THEME_PALETTES = {
+    "dark_xray": {
+        "bg": (11, 15, 25),
+        "card": (15, 23, 42),
+        "accent": (245, 158, 11),
+        "accent2": (56, 189, 248),
+        "badge": "WHERE MY DOLLAR GO • WEALTH X-RAY",
+    },
+    "crimson_alert": {
+        "bg": (22, 8, 14),
+        "card": (38, 14, 24),
+        "accent": (244, 63, 94),
+        "accent2": (250, 204, 21),
+        "badge": "MONEY TRAP ALERT • @WHEREMYDOLLARGO",
+    },
+    "emerald_hack": {
+        "bg": (6, 22, 18),
+        "card": (11, 36, 30),
+        "accent": (16, 185, 129),
+        "accent2": (250, 204, 21),
+        "badge": "DOLLAR HACK • @WHEREMYDOLLARGO",
+    },
+}
+
+async def synthesize_voice(text, output_audio_path, voice="en-US-AndrewNeural", rate="+12%"):
     import edge_tts
-    comm = edge_tts.Communicate(text, voice, rate="+0%", pitch="-2Hz")
+    comm = edge_tts.Communicate(text, voice, rate=rate, pitch="-1Hz")
     await comm.save(str(output_audio_path))
-    print(f"[VOICE] Synthesized audio to {output_audio_path}")
+    print(f"[VOICE] Synthesized audio ({voice}, {rate}) to {output_audio_path}")
 
 def get_audio_duration(audio_path):
     cmd = [
@@ -60,102 +84,108 @@ def get_audio_duration(audio_path):
     res = subprocess.run(cmd, capture_output=True, text=True, check=True)
     return float(res.stdout.strip())
 
-def create_slide_image(title, subtitle, metric_label, metric_val, detail_lines, progress_pct, output_path):
+def create_slide_image(title, subtitle, metric_label, metric_val, detail_lines, progress_pct, output_path, theme="dark_xray", takeaway_text=""):
+    pal = THEME_PALETTES.get(theme, THEME_PALETTES["dark_xray"])
+    bg_col = pal["bg"]
+    card_col = pal["card"]
+    acc1 = pal["accent"]
+    acc2 = pal["accent2"]
+
     w, h = 1080, 1920
-    im = Image.new("RGB", (w, h), color=NAVY_BG)
+    im = Image.new("RGB", (w, h), color=bg_col)
     draw = ImageDraw.Draw(im)
 
     # Subtle top glow
     for r in range(120, 0, -10):
-        alpha = int(25 * (r / 120))
-        draw.ellipse([(w//2 - r*4, -r*2), (w//2 + r*4, r*2)], fill=(16, 185, 129))
+        draw.ellipse([(w//2 - r*4, -r*2), (w//2 + r*4, r*2)], fill=acc1)
 
     # Top brand header
-    header_font = get_font(34)
-    draw.text((w // 2, 100), "WHERE MY DOLLAR GO", fill=TEAL_ACCENT, font=header_font, anchor="mm")
-    tagline_font = get_font(24)
-    draw.text((w // 2, 145), "Every Dollar, Explained • @WhereMyDollarGo", fill=TEXT_MUTED, font=tagline_font, anchor="mm")
+    header_font = get_font(32)
+    draw.text((w // 2, 110), pal["badge"], fill=acc1, font=header_font, anchor="mm")
 
     # Progress bar
-    bar_y = 190
-    draw.line([(80, bar_y), (w - 80, bar_y)], fill=(30, 41, 59), width=8)
+    bar_y = 175
+    draw.line([(80, bar_y), (w - 80, bar_y)], fill=(30, 41, 59), width=10)
     fill_w = int(80 + (w - 160) * progress_pct)
     if fill_w > 80:
-        draw.line([(80, bar_y), (fill_w, bar_y)], fill=TEAL_ACCENT, width=8)
+        draw.line([(80, bar_y), (fill_w, bar_y)], fill=acc1, width=10)
 
     # Title Card
-    title_font = get_font(52)
-    # Wrap title if long
+    title_font = get_font(56)
     words = title.split()
     lines = []
     cur = []
     for wd in words:
         cur.append(wd)
-        if len(" ".join(cur)) > 24:
+        if len(" ".join(cur)) > 22:
             lines.append(" ".join(cur))
             cur = []
     if cur:
         lines.append(" ".join(cur))
 
-    t_y = 300
+    t_y = 285
     for l in lines:
         draw.text((w // 2, t_y), l, fill=TEXT_WHITE, font=title_font, anchor="mm")
-        t_y += 68
+        t_y += 72
 
     if subtitle:
-        sub_font = get_font(32)
-        draw.text((w // 2, t_y + 20), subtitle, fill=CYAN_ACCENT, font=sub_font, anchor="mm")
+        sub_font = get_font(34)
+        draw.text((w // 2, t_y + 20), subtitle, fill=acc2, font=sub_font, anchor="mm")
 
     # Center Hero Metric Card
-    card_top = 580
-    card_bot = 1120
-    draw.rounded_rectangle([(80, card_top), (w - 80, card_bot)], radius=32, fill=CARD_BG, outline=(51, 65, 85), width=3)
+    card_top = 560
+    card_bot = 1150
+    draw.rounded_rectangle([(70, card_top), (w - 70, card_bot)], radius=32, fill=card_col, outline=acc1, width=4)
 
     label_font = get_font(32)
-    draw.text((w // 2, card_top + 70), metric_label.upper(), fill=GOLD_ACCENT, font=label_font, anchor="mm")
+    draw.text((w // 2, card_top + 75), metric_label.upper(), fill=acc2, font=label_font, anchor="mm")
 
-    val_font = get_font(96)
-    draw.text((w // 2, card_top + 180), metric_val, fill=TEXT_WHITE, font=val_font, anchor="mm")
+    val_font = get_font(92)
+    draw.text((w // 2, card_top + 190), str(metric_val), fill=acc1, font=val_font, anchor="mm")
 
     # Details inside card
-    det_font = get_font(34)
-    d_y = card_top + 310
-    for det in detail_lines:
-        draw.text((140, d_y), f"• {det}", fill=(226, 232, 240), font=det_font)
-        d_y += 62
+    det_font = get_font(35)
+    d_y = card_top + 315
+    for det in detail_lines[:3]:
+        draw.text((125, d_y), f"• {det[:42]}", fill=(226, 232, 240), font=det_font)
+        d_y += 68
 
     # Bottom Takeaway Card
-    bot_card_top = 1200
-    bot_card_bot = 1680
-    draw.rounded_rectangle([(80, bot_card_top), (w - 80, bot_card_bot)], radius=24, fill=(15, 23, 42), outline=(30, 41, 59), width=2)
+    bot_card_top = 1220
+    bot_card_bot = 1660
+    draw.rounded_rectangle([(70, bot_card_top), (w - 70, bot_card_bot)], radius=24, fill=card_col, outline=(51, 65, 85), width=2)
 
-    takeaway_header_font = get_font(28)
-    draw.text((120, bot_card_top + 50), "THE MONETARY BREAKDOWN:", fill=TEAL_ACCENT, font=takeaway_header_font)
+    takeaway_header_font = get_font(30)
+    draw.text((120, bot_card_top + 60), "BOTTOM LINE:", fill=acc2, font=takeaway_header_font)
 
-    bot_text_font = get_font(30)
-    info_points = [
-        "Primary Source: Official Federal & Regulatory Data",
-        "Updated for Current US Tax Year Baseline",
-        "General education, not financial, tax, or legal advice."
-    ]
-    by = bot_card_top + 110
-    for ip in info_points:
-        draw.text((120, by), f"✓ {ip}", fill=TEXT_MUTED, font=bot_text_font)
+    bot_text_font = get_font(34)
+    tk_words = (takeaway_text or "Follow @WhereMyDollarGo for daily real-world dollar breakdowns.").split()
+    tk_lines, cur = [], []
+    for wd in tk_words:
+        cur.append(wd)
+        if len(" ".join(cur)) > 32:
+            tk_lines.append(" ".join(cur))
+            cur = []
+    if cur:
+        tk_lines.append(" ".join(cur))
+    by = bot_card_top + 125
+    for line in tk_lines[:4]:
+        draw.text((120, by), line, fill=TEXT_WHITE, font=bot_text_font)
         by += 54
 
     # Bottom prompt
     call_font = get_font(36)
-    draw.text((w // 2, 1780), "Subscribe to @WhereMyDollarGo", fill=TEXT_WHITE, font=call_font, anchor="mm")
+    draw.text((w // 2, 1775), "Subscribe • @WhereMyDollarGo", fill=acc1, font=call_font, anchor="mm")
 
     im.save(output_path, "PNG")
 
-def render_short_video(topic_id, script_text, scenes_spec, output_mp4):
+def render_short_video(topic_id, script_text, scenes_spec, output_mp4, theme="dark_xray", voice="en-US-AndrewNeural", rate="+12%", takeaway_text=""):
     work_dir = OUTPUT_DIR / topic_id
     work_dir.mkdir(parents=True, exist_ok=True)
 
     audio_path = work_dir / "voice.mp3"
-    print(f"\n--- Generating Video: {topic_id} ---")
-    asyncio.run(synthesize_voice(script_text, audio_path))
+    print(f"\n--- Generating Video: {topic_id} [theme={theme}, voice={voice}, rate={rate}] ---")
+    asyncio.run(synthesize_voice(script_text, audio_path, voice=voice, rate=rate))
 
     total_duration = get_audio_duration(audio_path)
     print(f"Total audio duration: {total_duration:.2f} seconds")
@@ -174,7 +204,9 @@ def render_short_video(topic_id, script_text, scenes_spec, output_mp4):
             metric_val=spec["metric_val"],
             detail_lines=spec["details"],
             progress_pct=pct,
-            output_path=slide_img
+            output_path=slide_img,
+            theme=theme,
+            takeaway_text=takeaway_text,
         )
         concat_lines.append(f"file '{slide_img.resolve().as_posix()}'")
         concat_lines.append(f"duration {scene_duration:.3f}")

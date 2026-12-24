@@ -379,6 +379,1122 @@
         "wheremydollargo"
       ],
       "style": "2D Flat Architectural Explainer"
+    },
+    {
+      "id": "fin_401k_fee_trap",
+      "title": "The 1% 401(k) Fee That Quietly Eats 28% of Your Retirement",
+      "style": "Dark Wealth X-Ray",
+      "hook": "One tiny one-percent fee inside your retirement plan can steal more than a quarter of your future wealth.",
+      "script": "A one percent fee sounds harmless\u2014until forty years of compounding steals twenty eight percent of your final nest egg. Check your expense ratio today.",
+      "takeaway": "Switch from 1% active funds to 0.03% index funds to save six figures.",
+      "scenes": [
+        {
+          "title": "The 1% 401",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "1% FEE",
+          "details": [
+            "One tiny one-percent fee inside your retirement pl",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "-28% RETIREMENT",
+          "details": [
+            "A one percent fee sounds harmless\u2014until forty years ",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "EXPENSE RATIO TRAP",
+          "details": [
+            "Expense Ratio Trap drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "INDEX AT 0.03%",
+          "details": [
+            "Switch from 1% active funds to 0.03% index funds to ",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "401k",
+        "retirement",
+        "investing",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_credit_score_mortgage",
+      "title": "How a 60-Point Credit Drop Costs You $42,000 on a House",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Most buyers obsess over home price while a quiet interest rate bump steals forty thousand dollars.",
+      "script": "On a four hundred thousand dollar mortgage, dropping from a 760 score to a 680 score quietly adds over forty two thousand dollars in extra bank interest.",
+      "takeaway": "Pay utilization below 10% three months before locking any mortgage rate.",
+      "scenes": [
+        {
+          "title": "How a 60-Point Credit Drop Costs You",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "760 VS 680",
+          "details": [
+            "Most buyers obsess over home price while a quiet i",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "+$42,000 COST",
+          "details": [
+            "On a four hundred thousand dollar mortgage, dropping",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "CREDIT UTILIZATION",
+          "details": [
+            "Credit Utilization drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "LOCK LOWER APR",
+          "details": [
+            "Pay utilization below 10% three months before lockin",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "mortgage",
+        "creditscore",
+        "realestate",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_tax_bracket_myth",
+      "title": "Why Turning Down a Raise Because of Tax Brackets Costs You Money",
+      "style": "Dark Wealth X-Ray",
+      "hook": "No\u2014getting pushed into a higher US tax bracket never shrinks your paycheck.",
+      "script": "Only the dollars above the bracket line are taxed at the higher rate, never your whole salary. Turning down overtime or a raise literally leaves free money on the table.",
+      "takeaway": "Marginal brackets only tax each top slice, so earning more always nets more.",
+      "scenes": [
+        {
+          "title": "Why Turning Down a Raise Because of ",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "MARGINAL RATE",
+          "details": [
+            "No\u2014getting pushed into a higher US tax bracket nev",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "MYTH BUSTED",
+          "details": [
+            "Only the dollars above the bracket line are taxed at",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "ONLY TOP DOLLARS",
+          "details": [
+            "Only Top Dollars drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "ALWAYS TAKE RAISE",
+          "details": [
+            "Marginal brackets only tax each top slice, so earnin",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "taxes",
+        "paycheck",
+        "personalfinance",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_car_payment_trick",
+      "title": "The 84-Month Car Loan Trap Dealers Pray You Never Notice",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Ask for a lower monthly payment at the dealership and they quietly double your total interest.",
+      "script": "Stretching a thirty five thousand dollar car loan from 48 to 84 months drops the monthly bill, while quietly adding over seven thousand dollars in extra interest while the car drops in value.",
+      "takeaway": "Negotiate total out-the-door price, never monthly payment.",
+      "scenes": [
+        {
+          "title": "The 84-Month Car Loan Trap Dealers P",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "84 MONTHS",
+          "details": [
+            "Ask for a lower monthly payment at the dealership ",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "+$7,400 INTEREST",
+          "details": [
+            "Stretching a thirty five thousand dollar car loan fr",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "UNDERWATER LOAN",
+          "details": [
+            "Underwater Loan drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "NEGOTIATE PRICE",
+          "details": [
+            "Negotiate total out-the-door price, never monthly pa",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "carloan",
+        "dealership",
+        "money",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_bank_001_yield",
+      "title": "Why Leaving $10,000 in a Big Bank Checking Account Loses Money",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Big banks earn five percent on your cash while paying you zero point zero one percent.",
+      "script": "Leave ten thousand dollars in a giant traditional bank and you earn one dollar a year. Move it to an FDIC-insured high-yield account and you earn over four hundred dollars risk-free.",
+      "takeaway": "Keep 1 month cash in checking; move emergency savings to high yield.",
+      "scenes": [
+        {
+          "title": "Why Leaving $10,000 in a Big Bank Ch",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "0.01% APY",
+          "details": [
+            "Big banks earn five percent on your cash while pay",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "VS 4.30% HYSA",
+          "details": [
+            "Leave ten thousand dollars in a giant traditional ba",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "$1 VS $430/YR",
+          "details": [
+            "$1 Vs $430/Yr drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "SAME FDIC SAFETY",
+          "details": [
+            "Keep 1 month cash in checking; move emergency saving",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "savings",
+        "banking",
+        "hysa",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_cc_minimum_trap",
+      "title": "What Paying Only the Minimum on a $5,000 Credit Card Actually Costs",
+      "style": "Dark Wealth X-Ray",
+      "hook": "The bank calculates your minimum payment to keep you in debt for over twenty years.",
+      "script": "Pay only the two percent minimum on a five thousand dollar card at twenty four percent interest and you end up paying over eight thousand dollars in pure interest across twenty one years.",
+      "takeaway": "Even paying $75 extra each month cuts 15+ years off the debt.",
+      "scenes": [
+        {
+          "title": "What Paying Only the Minimum on a $5",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "24% APR",
+          "details": [
+            "The bank calculates your minimum payment to keep y",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "21 YEARS DEBT",
+          "details": [
+            "Pay only the two percent minimum on a five thousand ",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "$8,000+ INTEREST",
+          "details": [
+            "$8,000+ Interest drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "PAY OVER MINIMUM",
+          "details": [
+            "Even paying $75 extra each month cuts 15+ years off ",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "creditcard",
+        "debt",
+        "finance",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_airline_miles_bank",
+      "title": "How Airlines Secretly Make More Money as Banks Than Flying Planes",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Ticket sales barely break even\u2014selling points to credit card banks prints billions in profit.",
+      "script": "Major airlines sell billions of dollars in loyalty points directly to banks every year, turning passenger planes into flying rewards programs worth more than the aircraft themselves.",
+      "takeaway": "Banks buy miles cheap and profit when cardholders carry 25% APR balances.",
+      "scenes": [
+        {
+          "title": "How Airlines Secretly Make More Mone",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "0% MARGIN FLIGHTS",
+          "details": [
+            "Ticket sales barely break even\u2014selling points to c",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "BANKS BUY MILES",
+          "details": [
+            "Major airlines sell billions of dollars in loyalty p",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "25% APR INTEREST",
+          "details": [
+            "25% Apr Interest drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "FLYING BANK MODEL",
+          "details": [
+            "Banks buy miles cheap and profit when cardholders ca",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "airlines",
+        "creditcards",
+        "business",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_bnpl_phantom_debt",
+      "title": "Why '4 Easy Payments' Makes You Spend 40% More Without Noticing",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Splitting a hundred dollar impulse buy into four payments tricks your brain's pain center.",
+      "script": "Buy-now-pay-later splits mute your brain's financial pain signal, pushing shoppers to spend forty percent more and juggle hidden overlapping auto-drafts that trigger bank overdraft fees.",
+      "takeaway": "If you can't pay in 1 swipe today, stacking 4 micro-loans multiplies risk.",
+      "scenes": [
+        {
+          "title": "Why '4 Easy Payments' Makes You Spen",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "4 PAYMENTS",
+          "details": [
+            "Splitting a hundred dollar impulse buy into four p",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "+40% SPENDING",
+          "details": [
+            "Buy-now-pay-later splits mute your brain's financial",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "STACKED AUTODRAFTS",
+          "details": [
+            "Stacked Autodrafts drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "OVERDRAFT FEES",
+          "details": [
+            "If you can't pay in 1 swipe today, stacking 4 micro-",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "bnpl",
+        "spending",
+        "budgeting",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_shrinkflation_math",
+      "title": "How Companies Raise Grocery Prices 25% Without Changing the Sticker",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Your favorite cereal box stayed four dollars\u2014while twelve percent of the food silently vanished.",
+      "script": "Instead of raising a four dollar price tag, food brands shave two ounces off the bag and widen the cardboard box, raising your real cost per ounce by twenty five percent overnight.",
+      "takeaway": "Always compare the unit price per ounce tag, never the front box size.",
+      "scenes": [
+        {
+          "title": "How Companies Raise Grocery Prices 2",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "SAME $4.00",
+          "details": [
+            "Your favorite cereal box stayed four dollars\u2014while",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "-18% PRODUCT",
+          "details": [
+            "Instead of raising a four dollar price tag, food bra",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "+25% PER OUNCE",
+          "details": [
+            "+25% Per Ounce drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "CHECK UNIT PRICE",
+          "details": [
+            "Always compare the unit price per ounce tag, never t",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "shrinkflation",
+        "groceries",
+        "inflation",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_roth_ira_secret",
+      "title": "The Legal IRS Rule That Turns $6,500 a Year Into Tax-Free Millions",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Regular accounts tax your gains\u2014one retirement bucket lets every dollar of growth escape forever.",
+      "script": "Put money into a Roth IRA, invest in broad US index funds, and every dollar of compound profit over thirty years comes out completely federal tax-free at retirement.",
+      "takeaway": "Taxes paid up front buy decades of zero capital gains tax.",
+      "scenes": [
+        {
+          "title": "The Legal IRS Rule That Turns $6,500",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "$0 TAX ON GAINS",
+          "details": [
+            "Regular accounts tax your gains\u2014one retirement buc",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "COMPOUNDING FREE",
+          "details": [
+            "Put money into a Roth IRA, invest in broad US index ",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "ROTH IRA RULE",
+          "details": [
+            "Roth Ira Rule drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "START EARLY",
+          "details": [
+            "Taxes paid up front buy decades of zero capital gain",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "rothira",
+        "investing",
+        "taxes",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_medical_itemized_bill",
+      "title": "One 5-Word Sentence That Cuts US Hospital Bills by Up to 40%",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Most hospital invoices bundle mystery fees until you legally ask for an itemized statement.",
+      "script": "Medical bills often contain duplicate facility charges and upcoded supplies. Simply demanding an itemized bill with CPT billing codes forces auditors to strip errors before you pay.",
+      "takeaway": "Never pay a lump-sum hospital statement without an itemized code audit.",
+      "scenes": [
+        {
+          "title": "One 5-Word Sentence That Cuts US Hos",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "ITEMIZED BILL",
+          "details": [
+            "Most hospital invoices bundle mystery fees until y",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "CPT CODE AUDIT",
+          "details": [
+            "Medical bills often contain duplicate facility charg",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "-40% ERRORS",
+          "details": [
+            "-40% Errors drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "NEVER PAY BLIND",
+          "details": [
+            "Never pay a lump-sum hospital statement without an i",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "medicalbills",
+        "healthcare",
+        "personalfinance",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_index_vs_stockpicker",
+      "title": "Why 90% of Wall Street Pros Lose to a Boring S&P 500 Index Fund",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Billion-dollar hedge funds hire Ivy League PhDs\u2014and nine out of ten still underperform the market.",
+      "script": "Over fifteen year spans, high management fees and bad timing make ninety percent of active stock pickers lose to a cheap automated index fund holding the top 500 companies.",
+      "takeaway": "Low fees + zero panic-trading beats almost every expensive Wall Street fund.",
+      "scenes": [
+        {
+          "title": "Why 90% of Wall Street Pros Lose to ",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "90% LOSE",
+          "details": [
+            "Billion-dollar hedge funds hire Ivy League PhDs\u2014an",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "TO S&P 500",
+          "details": [
+            "Over fifteen year spans, high management fees and ba",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "HIGH FEES DRAG",
+          "details": [
+            "High Fees Drag drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "OWN THE INDEX",
+          "details": [
+            "Low fees + zero panic-trading beats almost every exp",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "indexfunds",
+        "sp500",
+        "investing",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_lifestyle_creep_trap",
+      "title": "Why People Earning $200,000 Still Live Paycheck to Paycheck",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Doubling your salary fails when every raise automatically upgrades your car, rent, and subscriptions.",
+      "script": "Nearly half of six-figure US earners hold almost zero liquid emergency savings because fixed monthly obligations expand faster than take-home pay after taxes.",
+      "takeaway": "Lock 50% of every raise directly into investments before upgrading habits.",
+      "scenes": [
+        {
+          "title": "Why People Earning $200,000 Still Li",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "$200K INCOME",
+          "details": [
+            "Doubling your salary fails when every raise automa",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "$0 SAVINGS",
+          "details": [
+            "Nearly half of six-figure US earners hold almost zer",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "FIXED COST CREEP",
+          "details": [
+            "Fixed Cost Creep drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "BANK HALF RAISES",
+          "details": [
+            "Lock 50% of every raise directly into investments be",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "salary",
+        "paycheck",
+        "wealth",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_extended_warranty_math",
+      "title": "Why Stores Push Extended Warranties Harder Than the Actual Product",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Retailers make razor-thin margins on TVs and laptops\u2014but up to 80% pure profit on warranty plans.",
+      "script": "Big-box chains earn most of their checkout profit from two-year protection plans designed so average repair payouts cost less than twenty cents on every dollar collected.",
+      "takeaway": "Skip retail warranties; check if your credit card doubles manufacturer coverage free.",
+      "scenes": [
+        {
+          "title": "Why Stores Push Extended Warranties ",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "80% MARGIN",
+          "details": [
+            "Retailers make razor-thin margins on TVs and lapto",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "20C PAYOUT",
+          "details": [
+            "Big-box chains earn most of their checkout profit fr",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "CHECKOUT TRAP",
+          "details": [
+            "Checkout Trap drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "CARD COVERAGE FREE",
+          "details": [
+            "Skip retail warranties; check if your credit card do",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "warranty",
+        "shopping",
+        "money",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_payday_400_apr",
+      "title": "How a $300 Cash Advance Quietly Turns Into a 391% APR Debt Spiral",
+      "style": "Dark Wealth X-Ray",
+      "hook": "A forty five dollar two-week loan fee looks small until you convert it to an annual rate.",
+      "script": "Roll over a two-week payday fee just six times and you pay back more in pure fees than the original cash borrowed\u2014at an effective interest rate near four hundred percent.",
+      "takeaway": "Payday rollovers compound faster than almost any legal consumer debt.",
+      "scenes": [
+        {
+          "title": "How a $300 Cash Advance Quietly Turn",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "$45 / 2 WEEKS",
+          "details": [
+            "A forty five dollar two-week loan fee looks small ",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "= 391% APR",
+          "details": [
+            "Roll over a two-week payday fee just six times and y",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "DEBT ROLLOVER",
+          "details": [
+            "Debt Rollover drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "AVOID PAYDAY TRAP",
+          "details": [
+            "Payday rollovers compound faster than almost any leg",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "payday",
+        "loans",
+        "debt",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_rent_vs_buy_hidden",
+      "title": "The 3 Hidden Costs Homeowners Forget When Saying Rent Is 'Dead Money'",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Paying rent isn't throwing cash away when interest, property tax, and repairs vanish too.",
+      "script": "In year one of a mortgage, over seventy five percent of your payment goes straight to non-equity interest, property tax, insurance, and maintenance\u2014not toward owning the house.",
+      "takeaway": "Invest the monthly difference when buying costs far more than renting.",
+      "scenes": [
+        {
+          "title": "The 3 Hidden Costs Homeowners Forget",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "75% NON-EQUITY",
+          "details": [
+            "Paying rent isn't throwing cash away when interest",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "TAX + REPAIRS",
+          "details": [
+            "In year one of a mortgage, over seventy five percent",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "INTEREST DRAIN",
+          "details": [
+            "Interest Drain drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "RUN BUY MATH",
+          "details": [
+            "Invest the monthly difference when buying costs far ",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "rentvsbuy",
+        "housing",
+        "realestate",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_escrow_tax_shock",
+      "title": "Why Your Monthly Mortgage Payment Can Suddenly Jump $400 Overnight",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Even a 'fixed-rate' mortgage can spike hundreds of dollars a month after year one.",
+      "script": "While your loan interest stays fixed, county property tax reassessments and spiking home insurance flow directly into your escrow payment, surprising new buyers with sudden shortages.",
+      "takeaway": "Budget 15% above year-one escrow estimates for property tax resets.",
+      "scenes": [
+        {
+          "title": "Why Your Monthly Mortgage Payment Ca",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "FIXED LOAN",
+          "details": [
+            "Even a 'fixed-rate' mortgage can spike hundreds of",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "ESCROW SPIKE",
+          "details": [
+            "While your loan interest stays fixed, county propert",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "+$400/MONTH",
+          "details": [
+            "+$400/Month drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "TAX REASSESSMENT",
+          "details": [
+            "Budget 15% above year-one escrow estimates for prope",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "mortgage",
+        "homebuying",
+        "personalfinance",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
+    },
+    {
+      "id": "fin_compound_25_vs_35",
+      "title": "Starting Investing at 25 vs 35 Costs Almost $500,000 for the Same Effort",
+      "style": "Dark Wealth X-Ray",
+      "hook": "Waiting just ten years to save the same five hundred a month cuts your final wealth in half.",
+      "script": "Invest five hundred a month from age twenty five and earn around one point two million by sixty five. Wait until thirty five, and you finish with under six hundred thousand\u2014half gone forever.",
+      "takeaway": "Time in the market beats bigger contributions later in life.",
+      "scenes": [
+        {
+          "title": "Starting Investing at 25 vs 35 Costs",
+          "subtitle": "The Surprising Number",
+          "metric_label": "Key Reality",
+          "metric_val": "AGE 25: $1.2M",
+          "details": [
+            "Waiting just ten years to save the same five hundr",
+            "Most people miss this hidden math",
+            "Here is the real dollar breakdown"
+          ]
+        },
+        {
+          "title": "What Actually Happens",
+          "subtitle": "Follow the Money",
+          "metric_label": "Real Impact",
+          "metric_val": "AGE 35: $565K",
+          "details": [
+            "Invest five hundred a month from age twenty five and",
+            "Compounds quietly over time",
+            "Backed by real US consumer math"
+          ]
+        },
+        {
+          "title": "The Hidden Lever",
+          "subtitle": "Why It Costs You",
+          "metric_label": "Watch Out For",
+          "metric_val": "10 YEARS = HALF",
+          "details": [
+            "10 Years = Half drains cashflow",
+            "Banks profit when buyers ignore fine print",
+            "Small percentages scale massively"
+          ]
+        },
+        {
+          "title": "The Smarter Move",
+          "subtitle": "Keep More Every Month",
+          "metric_label": "Your Edge",
+          "metric_val": "START SMALL NOW",
+          "details": [
+            "Time in the market beats bigger contributions later ",
+            "Automate the fix once",
+            "Subscribe to @WhereMyDollarGo"
+          ]
+        }
+      ],
+      "tags": [
+        "compounding",
+        "investing",
+        "wealthbuilding",
+        "wheremydollargo",
+        "personalfinance",
+        "shorts"
+      ]
     }
   ]
 }
