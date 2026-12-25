@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 74,
-  "last_run_utc": "2026-12-24T19:41:40.674047+00:00",
+  "last_run_utc": "2026-12-25T00:57:40.972002+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -729,6 +729,16 @@
       "youtube_id": "K4U-P8amA88",
       "status": "PUBLISHED",
       "scheduled_at": "2026-12-24T19:41:40.674028+00:00"
+    },
+    "2026-12-25_peak1_Evening_Prime_Peak_1830ET": {
+      "topic_id": "fin_credit_score_mortgage",
+      "title": "How a 60-Point Credit Drop Costs You $42,000 on a House",
+      "style": "Dark Wealth X-Ray (Gold/Navy)",
+      "method": "DARK_WEALTH_XRAY",
+      "publish_at": "2026-12-25T23:30:00Z",
+      "youtube_id": "-96_t_wA65w",
+      "status": "PUBLISHED",
+      "scheduled_at": "2026-12-25T00:57:40.971983+00:00"
     }
   },
   "weekly_history": []

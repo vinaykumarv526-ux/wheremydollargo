@@ -87,3 +87,4 @@ Rule: **Never reuse a visual style within the last 20 videos.**
 | Auto | 2026-12-24 | How Does Money Actually Work? (The Truth in 30 Seconds) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-24 | What is a Tax? (Explained in 40 Seconds) | 2D Flat Architectural Explainer | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-24 | The 1% 401(k) Fee That Quietly Eats 28% of Your Retirement | Dark Wealth X-Ray (Gold/Navy) | 9:16 (Short) | Staged Peak |
+| Auto | 2026-12-25 | How a 60-Point Credit Drop Costs You $42,000 on a House | Dark Wealth X-Ray (Gold/Navy) | 9:16 (Short) | Staged Peak |
