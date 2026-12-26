@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 74,
-  "last_run_utc": "2026-12-25T00:57:40.972002+00:00",
+  "last_run_utc": "2026-12-26T00:44:14.910405+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -739,6 +739,16 @@
       "youtube_id": "-96_t_wA65w",
       "status": "PUBLISHED",
       "scheduled_at": "2026-12-25T00:57:40.971983+00:00"
+    },
+    "2026-12-26_peak1_Evening_Prime_Peak_1830ET": {
+      "topic_id": "fin_tax_bracket_myth",
+      "title": "Why Turning Down a Raise Because of Tax Brackets Costs You Money",
+      "style": "Dark Wealth X-Ray (Gold/Navy)",
+      "method": "DARK_WEALTH_XRAY",
+      "publish_at": "2026-12-26T23:30:00Z",
+      "youtube_id": "i86O6w8DyNI",
+      "status": "PUBLISHED",
+      "scheduled_at": "2026-12-26T00:44:14.910384+00:00"
     }
   },
   "weekly_history": []
