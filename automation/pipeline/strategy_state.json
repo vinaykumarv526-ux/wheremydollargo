@@ -1,5 +1,5 @@
 {
-  "active_method": "DARK_WEALTH_XRAY",
+  "active_method": "MONEY_TRAP_ALERT",
   "method_rotation": [
     "DARK_WEALTH_XRAY",
     "MONEY_TRAP_ALERT",
@@ -25,8 +25,8 @@
       "label": "Emerald Money Hack Breakdown"
     }
   },
-  "method_started_utc": "2026-12-24T19:35:00Z",
-  "generation": 2,
+  "method_started_utc": "2026-12-28T00:22:06Z",
+  "generation": 3,
   "thresholds": {
     "min_evaluated_videos": 4,
     "min_age_hours": 24,
@@ -35,11 +35,11 @@
     "keep_min_max_views": 250,
     "keep_min_sub_gain": 2
   },
-  "last_observation_utc": "2026-12-24T19:35:00Z",
+  "last_observation_utc": "2026-12-28T00:22:06Z",
   "last_channel_snapshot": {
-    "views": 781,
+    "views": 884,
     "subscribers": 0,
-    "videos": 71
+    "videos": 81
   },
   "history": [
     {
@@ -51,6 +51,18 @@
       "avg_views": 5.5,
       "max_views": 48,
       "reason": "Low reach (avg=5.5 views across 15 videos, duplicate hardcoded Tax loop). Pivoting to DARK_WEALTH_XRAY with 18+ fresh US personal finance topics at 1/day peak."
+    },
+    {
+      "observed_utc": "2026-12-28T00:22:06Z",
+      "evaluated_method": "DARK_WEALTH_XRAY",
+      "decision": "SWITCH_METHOD",
+      "next_method": "MONEY_TRAP_ALERT",
+      "evaluated_count": 8,
+      "avg_views": 11.5,
+      "max_views": 37,
+      "view_delta": 103,
+      "sub_delta": 0,
+      "reason": "Low reach on DARK_WEALTH_XRAY across 8 videos (avg=11.5 < 50, max=37 < 250). Auto-switching to MONEY_TRAP_ALERT."
     }
   ]
 }

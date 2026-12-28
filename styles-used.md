@@ -89,3 +89,4 @@ Rule: **Never reuse a visual style within the last 20 videos.**
 | Auto | 2026-12-24 | The 1% 401(k) Fee That Quietly Eats 28% of Your Retirement | Dark Wealth X-Ray (Gold/Navy) | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-25 | How a 60-Point Credit Drop Costs You $42,000 on a House | Dark Wealth X-Ray (Gold/Navy) | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-26 | Why Turning Down a Raise Because of Tax Brackets Costs You Money | Dark Wealth X-Ray (Gold/Navy) | 9:16 (Short) | Staged Peak |
+| Auto | 2026-12-28 | The 84-Month Car Loan Trap Dealers Pray You Never Notice | Hidden Money Trap Alert (Crimson/Amber) | 9:16 (Short) | Staged Peak |

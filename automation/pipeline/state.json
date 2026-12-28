@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 74,
-  "last_run_utc": "2026-12-26T00:44:14.910405+00:00",
+  "last_run_utc": "2026-12-28T00:22:14.194715+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -749,6 +749,16 @@
       "youtube_id": "i86O6w8DyNI",
       "status": "PUBLISHED",
       "scheduled_at": "2026-12-26T00:44:14.910384+00:00"
+    },
+    "2026-12-28_peak1_Evening_Prime_Peak_1830ET": {
+      "topic_id": "fin_car_payment_trick",
+      "title": "The 84-Month Car Loan Trap Dealers Pray You Never Notice",
+      "style": "Hidden Money Trap Alert (Crimson/Amber)",
+      "method": "MONEY_TRAP_ALERT",
+      "publish_at": "2026-12-28T23:30:00Z",
+      "youtube_id": "U6cgV6ZQAKM",
+      "status": "PUBLISHED",
+      "scheduled_at": "2026-12-28T00:22:14.194696+00:00"
     }
   },
   "weekly_history": []
