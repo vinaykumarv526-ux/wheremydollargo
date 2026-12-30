@@ -55,11 +55,11 @@ THEME_PALETTES = {
         "badge": "WHERE MY DOLLAR GO • WEALTH X-RAY",
     },
     "crimson_alert": {
-        "bg": (22, 8, 14),
-        "card": (38, 14, 24),
-        "accent": (244, 63, 94),
-        "accent2": (250, 204, 21),
-        "badge": "MONEY TRAP ALERT • @WHEREMYDOLLARGO",
+        "bg": (17, 17, 19),
+        "card": (28, 28, 34),
+        "accent": (250, 204, 21),
+        "accent2": (239, 68, 68),
+        "badge": "WARNING: MONEY TRAP • @WHEREMYDOLLARGO",
     },
     "emerald_hack": {
         "bg": (6, 22, 18),
