@@ -95,13 +95,15 @@ def create_slide_image(title, subtitle, metric_label, metric_val, detail_lines, 
     im = Image.new("RGB", (w, h), color=bg_col)
     draw = ImageDraw.Draw(im)
 
-    # Subtle top glow
-    for r in range(120, 0, -10):
-        draw.ellipse([(w//2 - r*4, -r*2), (w//2 + r*4, r*2)], fill=acc1)
+    # Crisp top accent stripe (replaces solid blob that hid the header/progress bar)
+    draw.rectangle([(0, 0), (w, 16)], fill=acc1)
+    draw.rectangle([(0, 16), (w, 22)], fill=acc2)
 
-    # Top brand header
-    header_font = get_font(32)
-    draw.text((w // 2, 110), pal["badge"], fill=acc1, font=header_font, anchor="mm")
+    # Top brand header pill badge
+    header_font = get_font(30)
+    badge_txt = pal["badge"]
+    draw.rounded_rectangle([(80, 68), (w - 80, 138)], radius=35, fill=card_col, outline=acc1, width=3)
+    draw.text((w // 2, 103), badge_txt, fill=acc1, font=header_font, anchor="mm")
 
     # Progress bar
     bar_y = 175
@@ -147,7 +149,8 @@ def create_slide_image(title, subtitle, metric_label, metric_val, detail_lines, 
     det_font = get_font(35)
     d_y = card_top + 315
     for det in detail_lines[:3]:
-        draw.text((125, d_y), f"• {det[:42]}", fill=(226, 232, 240), font=det_font)
+        clean_det = str(det).lstrip("•- ").strip()
+        draw.text((125, d_y), f"• {clean_det[:42]}", fill=(226, 232, 240), font=det_font)
         d_y += 68
 
     # Bottom Takeaway Card
