@@ -91,3 +91,4 @@ Rule: **Never reuse a visual style within the last 20 videos.**
 | Auto | 2026-12-26 | Why Turning Down a Raise Because of Tax Brackets Costs You Money | Dark Wealth X-Ray (Gold/Navy) | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-28 | The 84-Month Car Loan Trap Dealers Pray You Never Notice | Hidden Money Trap Alert (Crimson/Amber) | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-29 | Why Leaving $10,000 in a Big Bank Checking Account Loses Money | Hidden Money Trap Alert (Crimson/Amber) | 9:16 (Short) | Staged Peak |
+| Auto | 2026-12-30 | What Paying Only the Minimum on a $5,000 Credit Card Actually Costs | Hidden Money Trap Alert (Crimson/Amber) | 9:16 (Short) | Staged Peak |

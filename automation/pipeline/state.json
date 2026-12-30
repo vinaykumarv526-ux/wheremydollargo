@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 74,
-  "last_run_utc": "2026-12-29T03:18:51.542344+00:00",
+  "last_run_utc": "2026-12-30T01:44:26.965848+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -769,6 +769,16 @@
       "youtube_id": "0j9ko2dD-oc",
       "status": "PUBLISHED",
       "scheduled_at": "2026-12-29T03:18:51.542325+00:00"
+    },
+    "2026-12-30_peak1_Evening_Prime_Peak_1830ET": {
+      "topic_id": "fin_cc_minimum_trap",
+      "title": "What Paying Only the Minimum on a $5,000 Credit Card Actually Costs",
+      "style": "Hidden Money Trap Alert (Crimson/Amber)",
+      "method": "MONEY_TRAP_ALERT",
+      "publish_at": "2026-12-30T23:30:00Z",
+      "youtube_id": "D-BQGWOPQVg",
+      "status": "PUBLISHED",
+      "scheduled_at": "2026-12-30T01:44:26.965829+00:00"
     }
   },
   "weekly_history": []
