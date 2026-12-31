@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 74,
-  "last_run_utc": "2026-12-30T01:44:26.965848+00:00",
+  "last_run_utc": "2026-12-31T01:24:48.143564+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -779,6 +779,16 @@
       "youtube_id": "D-BQGWOPQVg",
       "status": "PUBLISHED",
       "scheduled_at": "2026-12-30T01:44:26.965829+00:00"
+    },
+    "2026-12-31_peak1_Evening_Prime_Peak_1830ET": {
+      "topic_id": "fin_airline_miles_bank",
+      "title": "How Airlines Secretly Make More Money as Banks Than Flying Planes",
+      "style": "Emerald Money Hack Breakdown",
+      "method": "EMERALD_DEBT_HACK",
+      "publish_at": "2026-12-31T23:30:00Z",
+      "youtube_id": "2i7JiJjKo_I",
+      "status": "PUBLISHED",
+      "scheduled_at": "2026-12-31T01:24:48.143546+00:00"
     }
   },
   "weekly_history": []
