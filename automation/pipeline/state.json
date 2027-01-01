@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 74,
-  "last_run_utc": "2026-12-31T01:24:48.143564+00:00",
+  "last_run_utc": "2027-01-01T01:44:11.622624+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -789,6 +789,16 @@
       "youtube_id": "2i7JiJjKo_I",
       "status": "PUBLISHED",
       "scheduled_at": "2026-12-31T01:24:48.143546+00:00"
+    },
+    "2027-01-01_peak1_Evening_Prime_Peak_1830ET": {
+      "topic_id": "fin_bnpl_phantom_debt",
+      "title": "Why '4 Easy Payments' Makes You Spend 40% More Without Noticing",
+      "style": "Emerald Money Hack Breakdown",
+      "method": "EMERALD_DEBT_HACK",
+      "publish_at": "2027-01-01T23:30:00Z",
+      "youtube_id": null,
+      "status": "STAGED",
+      "scheduled_at": "2027-01-01T01:44:11.622606+00:00"
     }
   },
   "weekly_history": []
