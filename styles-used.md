@@ -94,3 +94,4 @@ Rule: **Never reuse a visual style within the last 20 videos.**
 | Auto | 2026-12-30 | What Paying Only the Minimum on a $5,000 Credit Card Actually Costs | Hidden Money Trap Alert (Crimson/Amber) | 9:16 (Short) | Staged Peak |
 | Auto | 2026-12-31 | How Airlines Secretly Make More Money as Banks Than Flying Planes | Emerald Money Hack Breakdown | 9:16 (Short) | Staged Peak |
 | Auto | 2027-01-01 | Why '4 Easy Payments' Makes You Spend 40% More Without Noticing | Emerald Money Hack Breakdown | 9:16 (Short) | Staged Peak |
+| Auto | 2027-01-02 | How Companies Raise Grocery Prices 25% Without Changing the Sticker | Emerald Money Hack Breakdown | 9:16 (Short) | Staged Peak |

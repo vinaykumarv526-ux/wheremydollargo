@@ -2,7 +2,7 @@
   "channel_handle": "@WhereMyDollarGo",
   "initialized_at": "2026-11-10T01:40:00Z",
   "next_topic_index": 74,
-  "last_run_utc": "2027-01-01T01:44:11.622624+00:00",
+  "last_run_utc": "2027-01-02T01:45:22.817500+00:00",
   "total_generated": 10,
   "scheduled_slots": {
     "2026-11-10_slot1": {
@@ -799,6 +799,16 @@
       "youtube_id": null,
       "status": "STAGED",
       "scheduled_at": "2027-01-01T01:44:11.622606+00:00"
+    },
+    "2027-01-02_peak1_Evening_Prime_Peak_1830ET": {
+      "topic_id": "fin_shrinkflation_math",
+      "title": "How Companies Raise Grocery Prices 25% Without Changing the Sticker",
+      "style": "Emerald Money Hack Breakdown",
+      "method": "EMERALD_DEBT_HACK",
+      "publish_at": "2027-01-02T23:30:00Z",
+      "youtube_id": null,
+      "status": "STAGED",
+      "scheduled_at": "2027-01-02T01:45:22.817484+00:00"
     }
   },
   "weekly_history": []
